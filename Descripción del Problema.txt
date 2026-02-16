@@ -1,0 +1,3 @@
+El problema consiste en que el personal está perdiendo mucho tiempo al generar las cotizaciones, por lo tanto se desarrolló un programa el cual permiten asegurar a las personas de acuerdo a la edad, a la cantidad de hijos y si está o no casado, de acuerdo a estas tres características será mas fácil ubicar los detalles de los recargos.
+
+

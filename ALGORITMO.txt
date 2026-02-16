@@ -1,0 +1,17 @@
+ALGORITMO
+
+1. Se declara la variable precio base, el cual tendrá siempre el valor de 2000
+2. Se declaran variables con el valor de los recargos basados en la edad y si son casados o no.
+3. Se declara la variable recargo hijos que será del 20% por cada hijo.
+4. Se inicializa la variable recargo y recargo total con 0.
+5. Se inicializa la variable precio final con 0.
+6. Se pide el nombre del usuario.
+7. Se pide la edad del usuario.
+8. Se pregunta si está o no casado.
+9. Se pregunta si tiene o no hijos.
+10. Se calculan los recargos con un if anidado basados en el rango de edades.
+11. Se calculan los recargos si cuentan con hijos.
+12. El precio final será el precio base + el recargo total.
+13. Se mostrará el nombre del asegurado.
+14. Se mostrará el recargo total.
+15. Se mostrará el precio final.
